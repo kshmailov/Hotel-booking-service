@@ -1,0 +1,52 @@
+### === IntelliJ IDEA ===
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+### === Gradle ===
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+### === Logs ===
+logs/
+*.log
+
+### === OS ===
+.DS_Store
+Thumbs.db
+
+### === Environment ===
+.env
+.env.*
+*.local
+
+### === Docker ===
+docker-compose.override.yml
+
+### === Spring Boot ===
+target/
+*.pid
+
+### === Test / coverage ===
+coverage/
+*.exec
+
+### === Temporary files ===
+tmp/
+*.tmp
+*.swp
+*.swo
+
+### === Node (если вдруг появится фронт) ===
+node_modules/
+
+### === IDE caches ===
+.cache/
+/gradle/wrapper/gradle-wrapper.jar
+/gradle/wrapper/gradle-wrapper.properties
+/gradlew
+/gradlew.bat
+/.gitattributes
